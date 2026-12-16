@@ -640,6 +640,10 @@ body.portrait #sdeals .xrows{width:auto}
 body.portrait #srate .ar{grid-template-columns:auto minmax(0,1fr)!important;gap:6px 12px}
 body.portrait #srate .aud,body.portrait #srate .au{max-width:100%;overflow:hidden}
 body.portrait #sapply .fs{opacity:1!important;transform:none!important}
+
+body.portrait #sdeals .xim{height:220px}
+body.portrait #sdeals .badge{top:12px;left:12px;font-size:13px;padding:6px 10px}
+body.portrait #sdeals .xk{font-size:28px}
 </style>
 </head>
 <body>
@@ -878,7 +882,7 @@ const portraitMQ=matchMedia('(orientation: portrait) and (max-width: 900px)');
 const isP=()=>portraitMQ.matches;
 function fit(){document.body.classList.toggle('portrait',isP());
   if(isP()){stage.style.transform='';return}
-  const s=Math.min(innerWidth/1920,innerHeight/1080);
+  const vw=document.documentElement.clientWidth||innerWidth;const vh=document.documentElement.clientHeight||innerHeight;const s=Math.min(vw/1920,vh/1080);
   stage.style.transform='translate(-50%,-50%) scale('+s+')'}
 const dots=document.getElementById('dots');
 slides.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('aria-label',s.dataset.title);b.onclick=e=>{e.stopPropagation();go(i)};dots.appendChild(b)});
@@ -920,7 +924,7 @@ function setupPortrait(){
 }
 function fromHash(scroll){const h=parseInt(location.hash.slice(1));go(h>=1&&h<=N?h-1:0,scroll)}
 function relayout(){fit();setupPortrait()}
-addEventListener('resize',relayout);portraitMQ.addEventListener&&portraitMQ.addEventListener('change',relayout);
+addEventListener('resize',relayout);if(window.visualViewport)visualViewport.addEventListener('resize',relayout);portraitMQ.addEventListener&&portraitMQ.addEventListener('change',relayout);
 addEventListener('hashchange',()=>fromHash(true));
 function setRing(i){const r=document.getElementById('ring');if(r)r.style.strokeDashoffset=(320*(1-(i+1)/N)).toFixed(1)}
 const sweep=document.getElementById('sweep');
