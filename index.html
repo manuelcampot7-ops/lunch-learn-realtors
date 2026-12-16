@@ -569,6 +569,77 @@ body.portrait .qrc.h .u{font-size:20px}
 body.portrait .slide.in .seg{stroke-dasharray:var(--len) 600}
 body.portrait .slide.in .br .bt i{width:var(--w)}
 
+
+/* ======================= v4 shorter ======================= */
+#s2 .figs{top:340px}
+#s2 .chg{position:absolute;left:120px;right:120px;top:700px;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.ch{border-top:2px solid var(--gold);padding-top:20px}
+.ch b{display:block;font-family:'Playfair Display';font-size:40px;font-weight:600;color:var(--gold)}
+.ch span{font-size:24px;color:var(--soft)}
+#srate .bars{left:120px;width:1000px;top:330px}
+#srate .pay{left:1210px;right:120px;top:330px}
+#srate .br{padding:18px 0}
+#srate .pay{padding:26px 34px}
+#srate .pc{padding:11px 0}
+#srate .pc b{font-size:46px}
+#srate .aud{position:absolute;left:120px;right:120px;top:760px;bottom:150px;display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.au{border:1px solid rgba(230,194,122,.35);padding:26px 34px 28px;background:rgba(7,23,54,.5)}
+.ak{font-family:'Playfair Display';font-style:italic;font-size:40px;color:var(--gold);margin-bottom:14px}
+.ar{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;align-items:baseline}
+.ar b{font-family:'Playfair Display';font-size:40px;font-weight:600;line-height:1}
+.ar span{font-size:24px;color:var(--cream)}
+#sdeals .xcards{position:absolute;left:110px;right:110px;top:300px;bottom:150px;display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.xc{background:var(--cream);color:var(--navy);display:flex;flex-direction:column;overflow:hidden}
+.xim{height:178px;background-size:cover;background-position:center 60%;position:relative;flex:none}
+.xim:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,23,54,.9),transparent 65%)}
+.xim .badge{left:16px;top:16px}
+.xb{position:absolute;left:24px;right:20px;bottom:14px;z-index:1;color:var(--cream)}
+.xk{font-family:'Playfair Display';font-size:34px;font-weight:600;line-height:1.05}
+.xa{font-size:17px;color:rgba(251,245,230,.85);margin-top:4px}
+.xp{display:flex;align-items:baseline;gap:14px;padding:16px 28px 8px}
+.xp b{font-family:'Playfair Display';font-size:46px;font-weight:700;line-height:1}
+.xp del{font-size:21px;color:#8a7650}
+.xp{flex-wrap:wrap}.xp span{margin-left:auto;white-space:nowrap;font-size:19px;font-weight:600;color:#7a5b22;text-align:right}
+.xmid{display:grid;grid-template-columns:170px 1fr;gap:22px;align-items:center;padding:4px 28px 0}
+.donut.sm{width:170px;height:170px}
+.donut.sm .dc b{font-size:34px}
+.donut.sm .dc small{font-size:13px}
+.xr{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:center;font-size:19px;padding:5px 0;border-bottom:1px solid rgba(10,31,77,.1)}
+.xr i{width:12px;height:12px;border-radius:2px}
+.xr b{font-weight:600;font-variant-numeric:tabular-nums}
+.xr.tot{grid-template-columns:1fr auto;border-bottom:0;border-top:2px solid var(--navy);font-weight:600;margin-top:3px}
+.xfig{display:grid;grid-template-columns:1fr 1fr;margin:auto 28px 0;border-top:1px solid rgba(10,31,77,.2);padding:12px 0 16px}
+.xfig small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#5b6a8e}
+.xfig b{font-family:'Playfair Display';font-size:30px;font-weight:700}
+#svip .stairs{top:380px;bottom:200px}
+#sapply .fs p{margin-top:4px}
+#srate .au{padding:22px 30px 20px}
+#srate .ak{font-size:36px;margin-bottom:10px}
+#srate .ar{grid-template-columns:auto 1fr auto 1fr auto 1fr;gap:8px 12px;align-items:center}
+#srate .ar b{font-size:38px}
+#srate .ar span{font-size:21px;line-height:1.2}
+#s1 .pcap{bottom:104px}
+body.portrait #s2 .chg,body.portrait .aud,body.portrait .xcards{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important}
+body.portrait #s2 .chg{grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+body.portrait .ch b{font-size:24px}
+body.portrait .ch span{font-size:15px}
+body.portrait #srate .aud{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
+body.portrait .au{padding:16px 18px}
+body.portrait .ak{font-size:26px}
+body.portrait .ar b{font-size:24px}
+body.portrait .ar span{font-size:15px}
+body.portrait #sdeals .xcards{display:grid;grid-template-columns:1fr!important;gap:18px;margin-top:22px}
+body.portrait .xc{min-height:520px}
+body.portrait .xim{height:160px}
+
+body.portrait #logob{display:none!important}
+body.portrait #sdeals .xmid{grid-template-columns:1fr!important;gap:10px}
+body.portrait #sdeals .donut.sm{width:150px;height:150px;margin:6px auto 0}
+body.portrait #sdeals .xrows{width:auto}
+
+body.portrait #srate .ar{grid-template-columns:auto minmax(0,1fr)!important;gap:6px 12px}
+body.portrait #srate .aud,body.portrait #srate .au{max-width:100%;overflow:hidden}
+body.portrait #sapply .fs{opacity:1!important;transform:none!important}
 </style>
 </head>
 <body>
@@ -591,13 +662,13 @@ body.portrait .slide.in .br .bt i{width:var(--w)}
   </div>
   <div class="col">
     <div class="rv up" style="--d:.3s"><span class="plaque"><img src="assets/img/logo-drh.svg" alt="D.R. Horton"></span></div>
-    <div class="eyebrow rv up" style="--d:.5s">El primer brunch de agradecimiento para Realtors</div>
+    
     <div class="mk"><span class="script" style="--d:.65s">Lunch &amp; Learn</span></div>
-    <h1 class="mk"><span style="--d:.9s">Homestead Exemption y <span class="gold">nuevas oportunidades</span> en casas nuevas</span></h1>
-    <div class="thanks ital rv up" style="--d:1.15s">Gracias por su gran trabajo y acompañamiento.</div>
+    <h1 class="mk"><span style="--d:.9s">Homestead Exemption <span class="gold">y casas nuevas</span></span></h1>
+    
     <dl class="meta rv up" style="--d:1.35s">
       <dt>Anfitriones</dt><dd><b>Manuel Campo · Raúl Lizaso</b> · D.R. Horton</dd>
-      <dt>Invitado</dt><dd><b>Esteban Moreno</b> · Lender, DHI Mortgage</dd>
+      <dt>Invitado</dt><dd><b>Esteban Moreno</b> · DHI Mortgage</dd>
       <dt>Cuándo</dt><dd><b>Miércoles 16 de diciembre de 2026</b> · 12:00 PM</dd>
       <dt>Dónde</dt><dd>Casa modelo Cali · 272 Marion Oaks Course, Ocala</dd>
     </dl>
@@ -610,276 +681,160 @@ body.portrait .slide.in .br .bt i{width:var(--w)}
 </section>
 
 <!-- S2 ENMIENDA 3 -->
+
+<!-- ENMIENDA 3 -->
 <section class="slide" id="s2" data-title="Enmienda 3">
   <div class="bg"></div>
   <div class="head">
-    <div class="kick rv up"><b>01</b><i class="ln"></i>Reforma de taxes</div>
-    <h2 class="mk"><span style="--d:.2s">Enmienda 3: <span class="gold">más exención homestead</span> en Florida</span></h2>
-    <div class="sub rv up" style="--d:.4s">Aprobada por los votantes el 3 de noviembre de 2026 · Presenta: <span class="gold">Esteban Moreno</span></div>
+    <div class="kick rv up"><b>01</b><i class="ln"></i>Reforma de taxes · Presenta <span class="gold">Esteban Moreno</span></div>
+    <h2 class="mk"><span style="--d:.2s">Enmienda 3: <span class="gold">más exención homestead</span></span></h2>
   </div>
   <div class="figs">
-    <div class="fg rv up" style="--d:.55s"><div class="yr">2027</div><div class="num g" data-count="150000" data-prefix="$"><span class="dl">$</span>150,000</div><p>Exento, impuestos no escolares</p></div>
-    <div class="fg rv up" style="--d:.7s"><div class="yr">2028</div><div class="num g" data-count="250000" data-prefix="$"><span class="dl">$</span>250,000</div><p>Luego, ajuste por inflación</p></div>
-    <div class="fg rv up" style="--d:.85s"><div class="yr">Escolar</div><div class="num"><span class="dl">$</span>25,000</div><p>Exención escolar, sin cambio</p></div>
+    <div class="fg rv up" style="--d:.55s"><div class="yr">2027</div><div class="num g" data-count="150000" data-prefix="$">$150,000</div><p>Exento, no escolares</p></div>
+    <div class="fg rv up" style="--d:.7s"><div class="yr">2028</div><div class="num g" data-count="250000" data-prefix="$">$250,000</div><p>Luego, por inflación</p></div>
+    <div class="fg rv up" style="--d:.85s"><div class="yr">Escolar</div><div class="num">$25,000</div><p>Sin cambio</p></div>
     <div class="fg rv up" style="--d:1s"><div class="yr">Sin homestead</div><div class="num">10% <span style="font-family:Jost;font-weight:300;color:var(--gold)">→</span> 5%</div><p>Tope anual al avalúo</p></div>
   </div>
-  <div class="tl">
-    <div class="base"></div><div class="bar"></div>
-    <div class="pt rv up" style="--d:1.4s"><div class="d">3 nov 2026</div><div class="t">Aprobada por los votantes</div></div>
-    <div class="pt rv up" style="--d:1.7s"><div class="d">1 ene 2027</div><div class="t">Entra en vigor</div></div>
-    <div class="pt rv up" style="--d:2s"><div class="d">Rol 2027</div><div class="t">Primer año de impuestos que aplica</div></div>
-    <div class="pt rv up" style="--d:2.3s"><div class="d">2028</div><div class="t">Sube hasta $250,000</div></div>
+  <div class="chg">
+    <div class="ch rv up" style="--d:1.2s"><b>31 dic 2026</b><span>Residente de Florida a esa fecha</span></div>
+    <div class="ch rv up" style="--d:1.35s"><b>1 ene 2027</b><span>Entra en vigor</span></div>
+    <div class="ch rv up" style="--d:1.5s"><b>$150K → $250K</b><span>Rol 2027 · rol 2028</span></div>
+    <div class="ch rv up" style="--d:1.65s"><b>Impuestos siguen</b><span>No se eliminan</span></div>
   </div>
-  <div class="note rv up" style="--d:2.6s">Importante: <b>los impuestos a la propiedad no se eliminan.</b></div>
-  <div class="src rv" style="--d:2.8s">Fuente: Florida Department of Revenue, PTO Bulletin 26-21</div>
   <div class="frame"></div>
 </section>
 
-<!-- S3 QUE CAMBIA -->
-<section class="slide" id="s3" data-title="Qué cambia" data-nofoot>
-  <div class="bg"></div>
-  <div class="pic"><div class="ph"><div class="kb" style="background-image:url(assets/img/cali-living.jpg)"></div></div><div class="cap rv" style="--d:1.3s">Casa modelo Cali · Marion Oaks</div></div>
-  <div class="wrap">
-    <div class="kick rv up"><b>02</b><i class="ln"></i>Lo que cambia</div>
-    <h2 class="mk"><span style="--d:.25s">Qué cambia para quien <span class="gold">compra casa nueva</span></span></h2>
-    <div class="list">
-      <div class="it rv lft" style="--d:.5s"><div class="n">1</div><div><h3>Más exención si es su residencia principal</h3><p>$150,000 en 2027 · $250,000 en 2028</p></div></div>
-      <div class="it key rv lft" style="--d:.68s"><div class="n">2</div><div><h3>Fecha clave: 31 de diciembre de 2026</h3><p>Sin residencia a esa fecha: exención actual; el aumento, desde el 5.º año</p></div></div>
-      <div class="it rv lft" style="--d:.86s"><div class="n">3</div><div><h3>Inversionistas y segundas casas</h3><p>Tope anual al avalúo: 5% (antes 10%)</p></div></div>
-      <div class="it rv lft" style="--d:1.04s"><div class="n">4</div><div><h3>Cada caso es diferente</h3><p>Confirmar con el Property Appraiser y el lender</p></div></div>
-    </div>
-  </div>
-  <div class="frame"></div>
-</section>
 
 
 <!-- SREQ REQUISITOS -->
+
+<!-- REQUISITOS -->
 <section class="slide" id="sreq" data-title="Requisitos">
   <div class="bg"></div>
   <div class="head">
-    <div class="kick rv up"><b>03</b><i class="ln"></i>Financiamiento</div>
+    <div class="kick rv up"><b>02</b><i class="ln"></i>Financiamiento</div>
     <h2 class="mk"><span style="--d:.2s">Qué necesita <span class="gold">su cliente</span></span></h2>
     <div class="guest rv up" style="--d:.45s"><span class="mono">EM</span><div><b>Esteban Moreno</b><small>Lender invitado · DHI Mortgage</small></div></div>
   </div>
   <div class="reqs">
-    <div class="rq clip" style="--d:.6s"><div class="rqk">FHA</div><div class="rqn" data-count="35" data-dec="1" data-suffix="%">3.5%</div><div class="rql">de entrada</div><ul><li>Puntaje 580 o más</li><li>Residencia principal</li></ul></div>
-    <div class="rq clip" style="--d:.8s"><div class="rqk">Convencional</div><div class="rqn">20%</div><div class="rql">de entrada = sin PMI</div><ul><li>Menos entrada: con PMI</li><li>Esteban revisa el caso</li></ul></div>
+    <div class="rq clip" style="--d:.6s"><div class="rqk">FHA</div><div class="rqn">3.5%</div><div class="rql">de entrada</div><ul><li>Puntaje 580 o más</li></ul></div>
+    <div class="rq clip" style="--d:.8s"><div class="rqk">Convencional</div><div class="rqn">20%</div><div class="rql">de entrada = sin PMI</div></div>
     <div class="rq clip" style="--d:1s"><div class="rqk">Documentos</div><ul class="docs"><li>Talonarios de pago</li><li>W-2 o declaraciones</li><li>Estados de cuenta</li><li>Identificación</li></ul></div>
   </div>
-  <div class="src rv" style="--d:1.4s">Requisitos generales · Fuentes: HUD Handbook 4000.1, CFPB · Esteban confirma cada caso</div>
+  <div class="src rv" style="--d:1.4s">Requisitos generales · lo confirma Esteban</div>
   <div class="frame"></div>
 </section>
 
 <!-- SRATE TASAS -->
-<section class="slide" id="srate" data-title="Tasas">
+
+<!-- TASAS + COMPRADORES -->
+<section class="slide" id="srate" data-title="Tasas, compradores e inversionistas">
   <div class="bg"></div>
   <div class="head">
-    <div class="kick rv up"><b>04</b><i class="ln"></i>Tasas</div>
+    <div class="kick rv up"><b>03</b><i class="ln"></i>Tasas</div>
     <h2 class="mk"><span style="--d:.2s">Mercado vs. <span class="gold">DHI Mortgage</span></span></h2>
   </div>
   <div class="bars">
-    <div class="br mkt rv lft" style="--d:.5s"><div class="bl"><b>Mercado</b><small>Promedio 30 años fijo · Freddie Mac</small></div><div class="bt"><i style="--w:100%;--d:.7s"></i></div><div class="bv" data-count="723" data-dec="2" data-suffix="%">7.23%</div></div>
-    <div class="br rv lft" style="--d:.7s"><div class="bl"><b>DHI convencional</b><small>30 años fijo</small></div><div class="bt"><i style="--w:82.8%;--d:.9s"></i></div><div class="bv g" data-count="599" data-dec="2" data-suffix="%">5.99%</div></div>
-    <div class="br rv lft" style="--d:.9s"><div class="bl"><b>DHI gobierno</b><small>FHA · VA · USDA · 30 años fijo</small></div><div class="bt"><i style="--w:76.1%;--d:1.1s"></i></div><div class="bv g" data-count="550" data-dec="2" data-suffix="%">5.50%</div></div>
+    <div class="br mkt rv lft" style="--d:.5s"><div class="bl"><b>Mercado</b></div><div class="bt"><i style="--w:100%;--d:.7s"></i></div><div class="bv">7.23%</div></div>
+    <div class="br rv lft" style="--d:.7s"><div class="bl"><b>DHI convencional</b></div><div class="bt"><i style="--w:82.8%;--d:.9s"></i></div><div class="bv g">5.99%</div></div>
+    <div class="br rv lft" style="--d:.9s"><div class="bl"><b>DHI gobierno</b></div><div class="bt"><i style="--w:76.1%;--d:1.1s"></i></div><div class="bv g">5.50%</div></div>
   </div>
   <div class="pay">
-    <div class="pt0 rv up" style="--d:1.3s">Préstamo de $300,000 · capital e interés al mes</div>
+    <div class="pt0 rv up" style="--d:1.2s">$300,000 · capital e interés al mes</div>
     <div class="pcols">
-      <div class="pc rv up" style="--d:1.45s"><small>7.23%</small><b>$2,042</b></div>
-      <div class="pc g rv up" style="--d:1.6s"><small>5.99%</small><b>$1,797</b><em>− $246 al mes</em></div>
-      <div class="pc g rv up" style="--d:1.75s"><small>5.50%</small><b>$1,703</b><em>− $339 al mes</em></div>
+      <div class="pc rv up" style="--d:1.35s"><small>7.23%</small><b>$2,042</b></div>
+      <div class="pc g rv up" style="--d:1.5s"><small>5.99%</small><b>$1,797</b><em>− $246</em></div>
+      <div class="pc g rv up" style="--d:1.65s"><small>5.50%</small><b>$1,703</b><em>− $339</em></div>
     </div>
   </div>
-  <div class="src rv" style="--d:2s">Mercado: Freddie Mac PMMS, 10 dic 2026. DHI Mortgage: casas D.R. Horton seleccionadas, residencia principal, sujeto a aprobación de crédito y disponibilidad; el APR es mayor. No es obligatorio usar DHI Mortgage.</div>
-  <div class="frame"></div>
-</section>
-
-<!-- SBUY COMPRADORES -->
-<section class="slide" id="sbuy" data-title="Compradores e inversionistas">
-  <div class="bg"></div>
-  <div class="head">
-    <div class="kick rv up"><b>05</b><i class="ln"></i>Para cada cliente</div>
-    <h2 class="mk"><span style="--d:.2s">Primera casa <span class="gold">o inversión</span></span></h2>
+  <div class="aud">
+    <div class="au rv up" style="--d:1.8s"><div class="ak">Primeros compradores</div><div class="ar"><b>3.5%</b><span>entrada FHA</span><b>5.50%</b><span>tasa gobierno*</span><b>$150K</b><span>homestead 2027</span></div></div>
+    <div class="au rv up" style="--d:1.95s"><div class="ak">Inversionistas</div><div class="ar"><b>5%</b><span>tope anual<br>al avalúo</span><b>$0</b><span>HOA y CDD<br>en Marion Oaks</span><b>Nueva</b><span>concreto y<br>smart home</span></div></div>
   </div>
-  <div class="duo">
-    <div class="pan clip" style="--d:.45s"><div class="ph"><div class="kb" style="background-image:url(assets/img/cali-front.jpg)"></div></div><div class="pov"></div>
-      <div class="pin"><div class="pk">Primeros compradores</div>
-        <div class="pl rv up" style="--d:.9s"><b>3.5%</b><span>de entrada con FHA</span></div>
-        <div class="pl rv up" style="--d:1.05s"><b>5.50%</b><span>tasa gobierno DHI*</span></div>
-        <div class="pl rv up" style="--d:1.2s"><b>$150K</b><span>exención homestead 2027</span></div>
-      </div></div>
-    <div class="pan clip" style="--d:.65s"><div class="ph"><div class="kb" style="background-image:url(assets/img/aerial.jpg)"></div></div><div class="pov"></div>
-      <div class="pin"><div class="pk">Inversionistas</div>
-        <div class="pl rv up" style="--d:1.1s"><b>5%</b><span>tope anual al avalúo sin homestead</span></div>
-        <div class="pl rv up" style="--d:1.25s"><b>$0</b><span>HOA y CDD en Marion Oaks</span></div>
-        <div class="pl rv up" style="--d:1.4s"><b>Nueva</b><span>bloque de concreto y smart home</span></div>
-      </div></div>
-  </div>
-  <div class="src rv" style="--d:1.7s">*Tasa DHI Mortgage solo para residencia principal, casas seleccionadas. Inversión: Esteban revisa opciones. Amenidades y cuotas según drhorton.com.</div>
+  <div class="src rv" style="--d:2.2s">Freddie Mac, 10 dic 2026 · *DHI: casas seleccionadas, residencia principal, sujeto a crédito</div>
   <div class="frame"></div>
 </section>
 <!-- S5 INVENTARIO -->
-<section class="slide" id="s5" data-title="Inventario">
-  <div class="bg"></div>
-  <div class="left">
-    <div class="kick rv up"><b>06</b><i class="ln"></i>Inventario</div>
-    <h2 class="mk"><span style="--d:.2s">Inventario <span class="gold">disponible</span></span></h2>
-    <div class="big rv up" style="--d:.4s"><div class="num" data-count="25">25</div><div class="lb">comunidades D.R. Horton</div></div>
-    <div class="regions">
-      <div class="rg rv lft" style="--d:.6s"><div class="k">11</div><div class="v"><b>Ocala</b>Derby Creek · Emerson Pointe · Laurel Commons · Marion Oaks · McGinley Landing · Mockingbird Reserve · Ocala Crossings South · Ocala Preserve · Ridge at Heath Brook · Silver Springs · Tartan Farms</div></div>
-      <div class="rg rv lft" style="--d:.75s"><div class="k">8</div><div class="v"><b>Alachua · Gainesville · Newberry</b>Avalon Woods · Briarwood · Buchanan Trails · Fletcher Trace · Oaks Preserve · Tara Esmerelda · Tara Verde · Tara Vista</div></div>
-      <div class="rg rv lft" style="--d:.9s"><div class="k">6</div><div class="v"><b>Belleview · Summerfield · Citrus · Wildwood</b>Autumn Glen · Sunset Hills · Citrus Springs · Lecanto Preserve · Triumph South · Twisted Oaks</div></div>
-    </div>
-  </div>
-  <div class="wall">
-    <div class="tile" style="--d:.35s;background:url(assets/img/posters/marion-oaks-spot-lots.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/marion-oaks-spot-lots.jpg" src="assets/video/marion-oaks-spot-lots.mp4"></video><div class="lab">Marion Oaks</div></div>
-    <div class="tile" style="--d:.45s;background:url(assets/img/posters/ocala-preserve.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/ocala-preserve.jpg" src="assets/video/ocala-preserve.mp4"></video><div class="lab">Ocala Preserve</div></div>
-    <div class="tile" style="--d:.55s;background:url(assets/img/posters/ridge-at-heath-brook.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/ridge-at-heath-brook.jpg" src="assets/video/ridge-at-heath-brook.mp4"></video><div class="lab">Ridge at Heath Brook</div></div>
-    <div class="tile" style="--d:.65s;background:url(assets/img/posters/ocala-crossings-south.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/ocala-crossings-south.jpg" src="assets/video/ocala-crossings-south.mp4"></video><div class="lab">Ocala Crossings South</div></div>
-    <div class="tile" style="--d:.75s;background:url(assets/img/posters/mockingbird-reserve-at-winding-oaks.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/mockingbird-reserve-at-winding-oaks.jpg" src="assets/video/mockingbird-reserve-at-winding-oaks.mp4"></video><div class="lab">Mockingbird Reserve</div></div>
-    <div class="tile" style="--d:.85s;background:url(assets/img/posters/mcginley-landing.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/mcginley-landing.jpg" src="assets/video/mcginley-landing.mp4"></video><div class="lab">McGinley Landing</div></div>
-  </div>
-  <div class="note rv up" style="--d:1.1s">Lista del día en <a href="https://manuelcampo.com" target="_blank" rel="noopener"><b>manuelcampo.com</b></a> y <a href="https://raullizasohomes.com" target="_blank" rel="noopener"><b>raullizasohomes.com</b></a>.</div>
-  <div class="frame"></div>
-</section>
+
 
 
 <!-- SDEALS 3 NEGOCIOS -->
-<section class="slide" id="sdeals" data-title="3 mejores negocios">
+
+<!-- NEGOCIOS + ESTIMADOS -->
+<section class="slide" id="sdeals" data-title="Negocios y estimados">
   <div class="bg"></div>
   <div class="head">
-    <div class="kick rv up"><b>07</b><i class="ln"></i>Negocios</div>
-    <h2 class="mk"><span style="--d:.2s">Los 3 mejores <span class="gold">negocios de hoy</span></span></h2>
+    <div class="kick rv up"><b>05</b><i class="ln"></i>Negocios</div>
+    <h2 class="mk"><span style="--d:.2s">3 mejores negocios <span class="gold">con su estimado</span></span></h2>
   </div>
-  <div class="deals"><div class="dcard rv up" style="--d:0.50s"><div class="dimg" style="background-image:url(assets/img/deal-marion-oaks.jpg)"><span class="badge">Bajó $11,080</span></div><div class="dbody"><div class="dk">Marion Oaks</div><h3>Cali</h3><div class="dp"><b>$319,990</b><del>$331,070</del></div><div class="ds">4 hab · 2 baños · 2 garaje · 1,828 sq ft</div></div></div><div class="dcard rv up" style="--d:0.68s"><div class="dimg" style="background-image:url(assets/img/deal-tartan-farms.jpg)"><span class="badge">Bajó $9,080</span></div><div class="dbody"><div class="dk">Tartan Farms</div><h3>Harper</h3><div class="dp"><b>$277,990</b><del>$287,070</del></div><div class="ds">4 hab · 2 baños · 2 garaje · 1,665 sq ft</div></div></div><div class="dcard rv up" style="--d:0.86s"><div class="dimg" style="background-image:url(assets/img/deal-ocala-crossings.jpg)"><span class="badge">5 habitaciones</span></div><div class="dbody"><div class="dk">Ocala Crossings South</div><h3>Hayden</h3><div class="dp"><b>$337,990</b></div><div class="ds">5 hab · 3 baños · 2 garaje · 2,605 sq ft</div></div></div></div>
-  <div class="src rv" style="--d:1.3s">Precios de drhorton.com al 15 dic 2026 · Pueden cambiar · Disponibles al revisar</div>
+  <div class="xcards"><div class="xc clip" style="--d:0.40s">
+    <div class="xim" style="background-image:url(assets/img/deal-marion-oaks.jpg)"><span class="badge">Bajó $11,080</span><div class="xb"><div class="xk">Marion Oaks · Cali</div><div class="xa">2469 SW 168th Pl · 4 hab · 2 baños · 1,828 sq ft</div></div></div>
+    <div class="xp"><b>$319,990</b><del>$331,070</del><span>FHA 30 años · 5.50%*</span></div>
+    <div class="xmid">
+      <div class="donut sm"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" class="trk"/><circle class="seg" cx="100" cy="100" r="80" stroke="#0A1F4D" style="--len:381.56;--d:1.00s;stroke-dashoffset:0.00"/><circle class="seg" cx="100" cy="100" r="80" stroke="#b8914b" style="--len:75.86;--d:1.18s;stroke-dashoffset:-381.56"/><circle class="seg" cx="100" cy="100" r="80" stroke="#6b7fa8" style="--len:14.97;--d:1.36s;stroke-dashoffset:-457.41"/><circle class="seg" cx="100" cy="100" r="80" stroke="#C5263D" style="--len:30.27;--d:1.54s;stroke-dashoffset:-472.38"/></svg><div class="dc"><b data-count="2350" data-prefix="$">$2,350</b><small>/mes</small></div></div>
+      <div class="xrows"><div class="xr"><i style="background:#0A1F4D"></i><span>Capital e interés</span><b>$1,783.95</b></div><div class="xr"><i style="background:#b8914b"></i><span>Impuestos</span><b>$354.66</b></div><div class="xr"><i style="background:#6b7fa8"></i><span>Seguro de casa</span><b>$70.00</b></div><div class="xr"><i style="background:#C5263D"></i><span>Seguro hipotecario</span><b>$141.53</b></div><div class="xr"><i style="background:#d9c39a"></i><span>Sin HOA ni CDD</span><b>$0.00</b></div><div class="xr tot"><span>Total estimado</span><b>$2,350.14</b></div></div>
+    </div>
+    <div class="xfig"><div><small>Entrada 3.5%</small><b>$11,200</b></div><div><small>Préstamo incl. UFMIP</small><b>$314,193</b></div></div>
+  </div><div class="xc clip" style="--d:0.58s">
+    <div class="xim" style="background-image:url(assets/img/deal-tartan-farms.jpg)"><span class="badge">Bajó $9,080</span><div class="xb"><div class="xk">Tartan Farms · Harper</div><div class="xa">6848 SW 45th Ave · 4 hab · 2 baños · 1,665 sq ft</div></div></div>
+    <div class="xp"><b>$277,990</b><del>$287,070</del><span>FHA 30 años · 5.50%*</span></div>
+    <div class="xmid">
+      <div class="donut sm"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" class="trk"/><circle class="seg" cx="100" cy="100" r="80" stroke="#0A1F4D" style="--len:342.59;--d:1.00s;stroke-dashoffset:0.00"/><circle class="seg" cx="100" cy="100" r="80" stroke="#b8914b" style="--len:69.64;--d:1.18s;stroke-dashoffset:-342.59"/><circle class="seg" cx="100" cy="100" r="80" stroke="#6b7fa8" style="--len:15.47;--d:1.36s;stroke-dashoffset:-412.23"/><circle class="seg" cx="100" cy="100" r="80" stroke="#C5263D" style="--len:27.18;--d:1.54s;stroke-dashoffset:-427.71"/><circle class="seg" cx="100" cy="100" r="80" stroke="#d9c39a" style="--len:47.77;--d:1.72s;stroke-dashoffset:-454.89"/></svg><div class="dc"><b data-count="2274" data-prefix="$">$2,274</b><small>/mes</small></div></div>
+      <div class="xrows"><div class="xr"><i style="background:#0A1F4D"></i><span>Capital e interés</span><b>$1,549.80</b></div><div class="xr"><i style="background:#b8914b"></i><span>Impuestos</span><b>$315.06</b></div><div class="xr"><i style="background:#6b7fa8"></i><span>Seguro de casa</span><b>$70.00</b></div><div class="xr"><i style="background:#C5263D"></i><span>Seguro hipotecario</span><b>$122.95</b></div><div class="xr"><i style="background:#d9c39a"></i><span>HOA + CDD</span><b>$216.10</b></div><div class="xr tot"><span>Total estimado</span><b>$2,273.91</b></div></div>
+    </div>
+    <div class="xfig"><div><small>Entrada 3.5%</small><b>$9,730</b></div><div><small>Préstamo incl. UFMIP</small><b>$272,954</b></div></div>
+  </div><div class="xc clip" style="--d:0.76s">
+    <div class="xim" style="background-image:url(assets/img/deal-ocala-crossings.jpg)"><div class="xb"><div class="xk">Ocala Crossings South · Hayden</div><div class="xa">8935 SW 46th Ave · 5 hab · 3 baños · 2,605 sq ft</div></div></div>
+    <div class="xp"><b>$337,990</b><span>Convencional 30 años · 5.99%*</span></div>
+    <div class="xmid">
+      <div class="donut sm"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" class="trk"/><circle class="seg" cx="100" cy="100" r="80" stroke="#0A1F4D" style="--len:380.34;--d:1.00s;stroke-dashoffset:0.00"/><circle class="seg" cx="100" cy="100" r="80" stroke="#b8914b" style="--len:80.04;--d:1.18s;stroke-dashoffset:-380.34"/><circle class="seg" cx="100" cy="100" r="80" stroke="#6b7fa8" style="--len:16.44;--d:1.36s;stroke-dashoffset:-460.38"/><circle class="seg" cx="100" cy="100" r="80" stroke="#d9c39a" style="--len:25.83;--d:1.54s;stroke-dashoffset:-476.82"/></svg><div class="dc"><b data-count="2140" data-prefix="$">$2,140</b><small>/mes</small></div></div>
+      <div class="xrows"><div class="xr"><i style="background:#0A1F4D"></i><span>Capital e interés</span><b>$1,619.40</b></div><div class="xr"><i style="background:#b8914b"></i><span>Impuestos</span><b>$340.81</b></div><div class="xr"><i style="background:#6b7fa8"></i><span>Seguro de casa</span><b>$70.00</b></div><div class="xr"><i style="background:#C5263D"></i><span>Seguro hipotecario</span><b>$0.00</b></div><div class="xr"><i style="background:#d9c39a"></i><span>HOA</span><b>$110.00</b></div><div class="xr tot"><span>Total estimado</span><b>$2,140.21</b></div></div>
+    </div>
+    <div class="xfig"><div><small>Entrada 20%</small><b>$67,598</b></div><div><small>Préstamo</small><b>$270,392</b></div></div>
+  </div></div>
+  <div class="src rv" style="--d:1.6s">*Estimado, no es un Loan Estimate oficial · drhorton.com, 15 dic 2026</div>
   <div class="frame"></div>
 </section>
 
-<!-- s9 ESTIMADO 1 -->
-<section class="slide est" id="s9" data-title="Estimado 1">
-  <div class="bg"></div>
-  <div class="epic"><div class="ph"><div class="kb" style="background-image:url(assets/img/deal-marion-oaks.jpg)"></div></div><div class="eov"></div>
-    <div class="einfo">
-      <div class="kick rv up" style="--d:.4s"><b>01</b><i class="ln"></i>Negocio 1 · Marion Oaks</div>
-      <h2 class="mk"><span style="--d:.55s">Cali</span></h2>
-      <div class="eaddr rv up" style="--d:.7s">2469 SW 168th Pl, Ocala</div>
-      <div class="especs rv up" style="--d:.8s">4 hab · 2 baños · 2 garaje · 1,828 sq ft</div>
-      <div class="eprice rv up" style="--d:.9s"><b>$319,990</b><del>$331,070</del></div>
-      <div class="dsave rv up" style="--d:.9s">Bajó $11,080</div>
-    </div>
-  </div>
-  <div class="ecard clip" style="--d:.35s">
-    <div class="eh"><span class="plaque sm"><img src="assets/img/logo-drh.svg" alt="D.R. Horton"></span><div><div class="et">Estimado de pago mensual</div><div class="ep">FHA 30 años · 5.50%<sup>*</sup></div></div></div>
-    <div class="eb">
-      <div class="donut"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" class="trk"/><circle class="seg" cx="100" cy="100" r="80" stroke="#0A1F4D" style="--len:381.56;--d:1.00s;stroke-dashoffset:0.00"/><circle class="seg" cx="100" cy="100" r="80" stroke="#b8914b" style="--len:75.86;--d:1.18s;stroke-dashoffset:-381.56"/><circle class="seg" cx="100" cy="100" r="80" stroke="#6b7fa8" style="--len:14.97;--d:1.36s;stroke-dashoffset:-457.41"/><circle class="seg" cx="100" cy="100" r="80" stroke="#C5263D" style="--len:30.27;--d:1.54s;stroke-dashoffset:-472.38"/><circle class="seg" cx="100" cy="100" r="80" stroke="#d9c39a" style="--len:0.00;--d:1.72s;stroke-dashoffset:-502.65"/></svg><div class="dc"><small>Total estimado</small><b data-count="2350" data-prefix="$">$2,350</b><small>al mes</small></div></div>
-      <div class="erows"><div class="er rv up" style="--d:1.10s"><i style="background:#0A1F4D"></i><span>Capital e interés</span><b>$1,783.95</b></div><div class="er rv up" style="--d:1.22s"><i style="background:#b8914b"></i><span>Impuesto</span><b>$354.66</b></div><div class="er rv up" style="--d:1.34s"><i style="background:#6b7fa8"></i><span>Seguro de casa</span><b>$70.00</b></div><div class="er rv up" style="--d:1.46s"><i style="background:#C5263D"></i><span>Seguro hipotecario (MIP)</span><b>$141.53</b></div><div class="er rv up" style="--d:1.58s"><i style="background:#d9c39a"></i><span>Sin HOA ni CDD</span><b>$0</b></div><div class="er tot"><span>Total estimado</span><b>$2,350.14</b></div></div>
-    </div>
-    <div class="efig">
-      <div><small>Precio</small><b>$319,990</b></div>
-      <div><small>Entrada 3.5%</small><b>$11,200</b></div>
-      <div><small>Préstamo (incl. UFMIP)</small><b>$314,193</b></div>
-    </div>
-    <div class="efine">*Programa supuesto para el ejemplo. Estimado, no es un Loan Estimate oficial. Manuel, Raúl y DHI Mortgage confirman las cifras.</div>
-  </div>
-  <div class="frame"></div>
-</section>
-
-<!-- s10 ESTIMADO 2 -->
-<section class="slide est" id="s10" data-title="Estimado 2">
-  <div class="bg"></div>
-  <div class="epic"><div class="ph"><div class="kb" style="background-image:url(assets/img/deal-tartan-farms.jpg)"></div></div><div class="eov"></div>
-    <div class="einfo">
-      <div class="kick rv up" style="--d:.4s"><b>02</b><i class="ln"></i>Negocio 2 · Tartan Farms</div>
-      <h2 class="mk"><span style="--d:.55s">Harper</span></h2>
-      <div class="eaddr rv up" style="--d:.7s">6848 SW 45th Ave, Ocala</div>
-      <div class="especs rv up" style="--d:.8s">4 hab · 2 baños · 2 garaje · 1,665 sq ft</div>
-      <div class="eprice rv up" style="--d:.9s"><b>$277,990</b><del>$287,070</del></div>
-      <div class="dsave rv up" style="--d:.9s">Bajó $9,080</div>
-    </div>
-  </div>
-  <div class="ecard clip" style="--d:.35s">
-    <div class="eh"><span class="plaque sm"><img src="assets/img/logo-drh.svg" alt="D.R. Horton"></span><div><div class="et">Estimado de pago mensual</div><div class="ep">FHA 30 años · 5.50%<sup>*</sup></div></div></div>
-    <div class="eb">
-      <div class="donut"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" class="trk"/><circle class="seg" cx="100" cy="100" r="80" stroke="#0A1F4D" style="--len:342.59;--d:1.00s;stroke-dashoffset:0.00"/><circle class="seg" cx="100" cy="100" r="80" stroke="#b8914b" style="--len:69.64;--d:1.18s;stroke-dashoffset:-342.59"/><circle class="seg" cx="100" cy="100" r="80" stroke="#6b7fa8" style="--len:15.47;--d:1.36s;stroke-dashoffset:-412.23"/><circle class="seg" cx="100" cy="100" r="80" stroke="#C5263D" style="--len:27.18;--d:1.54s;stroke-dashoffset:-427.71"/><circle class="seg" cx="100" cy="100" r="80" stroke="#d9c39a" style="--len:47.77;--d:1.72s;stroke-dashoffset:-454.89"/></svg><div class="dc"><small>Total estimado</small><b data-count="2274" data-prefix="$">$2,274</b><small>al mes</small></div></div>
-      <div class="erows"><div class="er rv up" style="--d:1.10s"><i style="background:#0A1F4D"></i><span>Capital e interés</span><b>$1,549.80</b></div><div class="er rv up" style="--d:1.22s"><i style="background:#b8914b"></i><span>Impuesto</span><b>$315.06</b></div><div class="er rv up" style="--d:1.34s"><i style="background:#6b7fa8"></i><span>Seguro de casa</span><b>$70.00</b></div><div class="er rv up" style="--d:1.46s"><i style="background:#C5263D"></i><span>Seguro hipotecario (MIP)</span><b>$122.95</b></div><div class="er rv up" style="--d:1.58s"><i style="background:#d9c39a"></i><span>HOA $15 + CDD $201</span><b>$216.10</b></div><div class="er tot"><span>Total estimado</span><b>$2,273.91</b></div></div>
-    </div>
-    <div class="efig">
-      <div><small>Precio</small><b>$277,990</b></div>
-      <div><small>Entrada 3.5%</small><b>$9,730</b></div>
-      <div><small>Préstamo (incl. UFMIP)</small><b>$272,954</b></div>
-    </div>
-    <div class="efine">*Programa supuesto para el ejemplo. Estimado, no es un Loan Estimate oficial. Manuel, Raúl y DHI Mortgage confirman las cifras.</div>
-  </div>
-  <div class="frame"></div>
-</section>
-
-<!-- s11 ESTIMADO 3 -->
-<section class="slide est" id="s11" data-title="Estimado 3">
-  <div class="bg"></div>
-  <div class="epic"><div class="ph"><div class="kb" style="background-image:url(assets/img/deal-ocala-crossings.jpg)"></div></div><div class="eov"></div>
-    <div class="einfo">
-      <div class="kick rv up" style="--d:.4s"><b>03</b><i class="ln"></i>Negocio 3 · Ocala Crossings South</div>
-      <h2 class="mk"><span style="--d:.55s">Hayden</span></h2>
-      <div class="eaddr rv up" style="--d:.7s">8935 SW 46th Ave, Ocala</div>
-      <div class="especs rv up" style="--d:.8s">5 hab · 3 baños · 2 garaje · 2,605 sq ft</div>
-      <div class="eprice rv up" style="--d:.9s"><b>$337,990</b></div>
-      
-    </div>
-  </div>
-  <div class="ecard clip" style="--d:.35s">
-    <div class="eh"><span class="plaque sm"><img src="assets/img/logo-drh.svg" alt="D.R. Horton"></span><div><div class="et">Estimado de pago mensual</div><div class="ep">Convencional 30 años · 5.99%<sup>*</sup></div></div></div>
-    <div class="eb">
-      <div class="donut"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" class="trk"/><circle class="seg" cx="100" cy="100" r="80" stroke="#0A1F4D" style="--len:380.34;--d:1.00s;stroke-dashoffset:0.00"/><circle class="seg" cx="100" cy="100" r="80" stroke="#b8914b" style="--len:80.04;--d:1.18s;stroke-dashoffset:-380.34"/><circle class="seg" cx="100" cy="100" r="80" stroke="#6b7fa8" style="--len:16.44;--d:1.36s;stroke-dashoffset:-460.38"/><circle class="seg" cx="100" cy="100" r="80" stroke="#C5263D" style="--len:0.00;--d:1.54s;stroke-dashoffset:-476.82"/><circle class="seg" cx="100" cy="100" r="80" stroke="#d9c39a" style="--len:25.83;--d:1.72s;stroke-dashoffset:-476.82"/></svg><div class="dc"><small>Total estimado</small><b data-count="2140" data-prefix="$">$2,140</b><small>al mes</small></div></div>
-      <div class="erows"><div class="er rv up" style="--d:1.10s"><i style="background:#0A1F4D"></i><span>Capital e interés</span><b>$1,619.40</b></div><div class="er rv up" style="--d:1.22s"><i style="background:#b8914b"></i><span>Impuesto</span><b>$340.81</b></div><div class="er rv up" style="--d:1.34s"><i style="background:#6b7fa8"></i><span>Seguro de casa</span><b>$70.00</b></div><div class="er rv up" style="--d:1.46s"><i style="background:#C5263D"></i><span>Seguro hipotecario</span><b>$0</b></div><div class="er rv up" style="--d:1.58s"><i style="background:#d9c39a"></i><span>HOA</span><b>$110.00</b></div><div class="er tot"><span>Total estimado</span><b>$2,140.21</b></div></div>
-    </div>
-    <div class="efig">
-      <div><small>Precio</small><b>$337,990</b></div>
-      <div><small>Entrada 20%</small><b>$67,598</b></div>
-      <div><small>Préstamo</small><b>$270,392</b></div>
-    </div>
-    <div class="efine">*Programa supuesto para el ejemplo. Estimado, no es un Loan Estimate oficial. Manuel, Raúl y DHI Mortgage confirman las cifras.</div>
-  </div>
-  <div class="frame"></div>
-</section>
 
 <!-- SVIP PROGRAMA VIP -->
+
+<!-- VIP -->
 <section class="slide" id="svip" data-title="Programa VIP">
   <div class="bg"></div>
   <div class="head">
-    <div class="kick rv up"><b>08</b><i class="ln"></i>Programa VIP</div>
+    <div class="kick rv up"><b>06</b><i class="ln"></i>Programa VIP</div>
     <h2 class="mk"><span style="--d:.2s">Programa VIP <span class="gold">para Realtors</span></span></h2>
-    <div class="sub rv up" style="--d:.4s">Hasta <b class="gold">4%</b> de comisión · Cuentan sus ventas en toda la región de Florida</div>
   </div>
   <div class="stairs">
-    <div class="sp" style="--h:52%;--d:.6s"><div class="sl">Ventas 1 y 2</div><div class="sbar"><div class="sv" data-count="3" data-suffix="%">3%</div><div class="sx">$9,600</div></div></div>
-    <div class="sp" style="--h:72%;--d:.85s"><div class="sl">Ventas 3 y 4</div><div class="sbar"><div class="sv" data-count="35" data-dec="1" data-suffix="%">3.5%</div><div class="sx">$11,200</div></div></div>
-    <div class="sp top" style="--h:94%;--d:1.1s"><div class="sl">Venta 5 en adelante</div><div class="sbar"><div class="sv" data-count="4" data-suffix="%">4%</div><div class="sx">$12,800</div></div></div>
-    <div class="sxl rv" style="--d:1.6s">Comisión de ejemplo sobre $319,990</div>
+    <div class="sp" style="--h:52%;--d:.6s"><div class="sl">Ventas 1 y 2</div><div class="sbar"><div class="sv" data-count="3" data-suffix="%">3%</div></div></div>
+    <div class="sp" style="--h:72%;--d:.85s"><div class="sl">Ventas 3 y 4</div><div class="sbar"><div class="sv" data-count="35" data-dec="1" data-suffix="%">3.5%</div></div></div>
+    <div class="sp top" style="--h:94%;--d:1.1s"><div class="sl">Desde la venta 5</div><div class="sbar"><div class="sv" data-count="4" data-suffix="%">4%</div></div></div>
   </div>
   <div class="rules">
-    <div class="ru rv rgt" style="--d:1.3s"><b>1 ene – 31 dic 2026</b><span>Contratos escritos y ratificados</span></div>
+    <div class="ru rv rgt" style="--d:1.3s"><b>Todo 2026</b><span>Contratos del 1 ene al 31 dic 2026</span></div>
     <div class="ru rv rgt" style="--d:1.45s"><b>31 de diciembre</b><span>Los niveles se reinician</span></div>
-    <div class="ru rv rgt" style="--d:1.6s"><b>Antes de la primera visita</b><span>Registre o acompañe a su cliente</span></div>
-    <div class="ru rv rgt" style="--d:1.75s"><b>Cliente nuevo</b><span>Sin registro previo con D.R. Horton</span></div>
+    <div class="ru rv rgt" style="--d:1.6s"><b>Toda Florida</b><span>Cuentan sus ventas en la región</span></div>
+    <div class="ru rv rgt" style="--d:1.75s"><b>Registro previo</b><span>Registre a su cliente antes de la primera visita</span></div>
   </div>
-  <div class="src rv" style="--d:2s">La comisión nunca supera el acuerdo escrito con su cliente. Sujeto a los términos del programa de D.R. Horton y a límites del lender.</div>
   <div class="frame"></div>
 </section>
 
 <!-- SAPPLY COMO APLICAR -->
+
+<!-- COMO APLICAR -->
 <section class="slide" id="sapply" data-title="Cómo ayudamos">
   <div class="bg"></div>
   <div class="head">
-    <div class="kick rv up"><b>09</b><i class="ln"></i>Trabajemos juntos</div>
+    <div class="kick rv up"><b>07</b><i class="ln"></i>Trabajemos juntos</div>
     <h2 class="mk"><span style="--d:.2s">Así ayudamos a <span class="gold">su cliente</span></span></h2>
   </div>
   <div class="flow">
     <div class="track"><i></i><span class="dot"></span></div>
-    <div class="fs" style="--d:.7s"><div class="fn">1</div><h3>Registro</h3><p>Antes de la primera visita</p></div>
-    <div class="fs" style="--d:1.2s"><div class="fn">2</div><h3>Casas</h3><p>Opciones según presupuesto y fecha</p></div>
-    <div class="fs" style="--d:1.7s"><div class="fn">3</div><h3>Aplicación</h3><p>Con Esteban Moreno · DHI Mortgage</p></div>
-    <div class="fs" style="--d:2.2s"><div class="fn">4</div><h3>Cierre</h3><p>Lo acompañamos de contrato a cierre</p></div>
+    <div class="fs" style="--d:.7s"><div class="fn">1</div><h3>Registro</h3></div>
+    <div class="fs" style="--d:1.2s"><div class="fn">2</div><h3>Casas</h3></div>
+    <div class="fs" style="--d:1.7s"><div class="fn">3</div><h3>Aplicación</h3><p>Esteban · DHI Mortgage</p></div>
+    <div class="fs" style="--d:2.2s"><div class="fn">4</div><h3>Cierre</h3></div>
   </div>
   <div class="qrrow">
     <a class="qrc h rv up" style="--d:2.5s" href="https://manuelcampo.com" target="_blank" rel="noopener"><img src="assets/img/qr-manuelcampo.svg" alt="QR manuelcampo.com"><div><div class="who">Manuel Campo</div><div class="u">manuelcampo.com</div></div></a>
@@ -895,7 +850,7 @@ body.portrait .slide.in .br .bt i{width:var(--w)}
     <div class="rv up" style="--d:.2s"><span class="plaque"><img src="assets/img/logo-drh.svg" alt="D.R. Horton"></span></div>
     <div class="mk"><span class="script" style="--d:.45s">¡Gracias!</span></div>
     <h2 class="mk"><span style="--d:.7s">Hora de la rifa</span></h2>
-    <div class="p rv up" style="--d:.95s">Gracias por su gran trabajo y acompañamiento.</div>
+    
     <div class="hosts rv up" style="--d:1.1s">Manuel Campo <i></i> Raúl Lizaso <i></i> <span class="nw">D.R. Horton</span></div>
     <div class="qrs">
       <a class="qrc rv up" style="--d:1.3s" href="https://manuelcampo.com" target="_blank" rel="noopener"><div class="who">Manuel Campo</div><img src="assets/img/qr-manuelcampo.svg" alt="QR manuelcampo.com"><div class="u">manuelcampo.com</div></a>
