@@ -13,7 +13,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#050e24;overflow:hidden;color:var(--cream);font-family:'Jost',system-ui,sans-serif}
 #stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center;overflow:hidden;background:var(--navy);cursor:pointer}
-video.clip{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;background:var(--navy);opacity:0;visibility:hidden;z-index:1;transform:scale(1.045);filter:brightness(.72)}
+video.clip{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover;background:var(--navy);opacity:0;visibility:hidden;z-index:1;transform:none;filter:brightness(.72)}
 video.clip.on{opacity:1;visibility:visible;z-index:2;transform:none;filter:none}
 video.clip.leaving{opacity:1;visibility:visible;z-index:2}
 #veil{position:absolute;inset:0;z-index:8;pointer-events:none;opacity:0;background:linear-gradient(90deg,rgba(5,14,36,0),rgba(5,14,36,.55))}
@@ -104,12 +104,12 @@ function go(i){
   if(dir>0){
     to.style.clipPath='inset(0 0 0 100%)';
     to.animate([
-      {clipPath:'inset(0 0 0 100%)', transform:'scale(1.06)', filter:'brightness(.78)'},
-      {clipPath:'inset(0 0 0 0%)', transform:'scale(1)', filter:'brightness(1)'}
+      {clipPath:'inset(0 0 0 100%)', filter:'brightness(.9)'},
+      {clipPath:'inset(0 0 0 0%)', filter:'brightness(1)'}
     ],{duration:dur,easing:ease,fill:'forwards'});
     from.animate([
       {transform:'scale(1) translateX(0)', filter:'brightness(1)'},
-      {transform:'scale(1.03)', filter:'brightness(.62)'}
+      {filter:'brightness(.72)'}
     ],{duration:dur,easing:ease,fill:'forwards'});
     blade.animate([
       {transform:'translateX(1980px)', opacity:0},
@@ -126,12 +126,12 @@ function go(i){
   }else{
     to.style.clipPath='inset(0 100% 0 0)';
     to.animate([
-      {clipPath:'inset(0 100% 0 0)', transform:'scale(1.06)', filter:'brightness(.78)'},
-      {clipPath:'inset(0 0 0 0)', transform:'scale(1)', filter:'brightness(1)'}
+      {clipPath:'inset(0 100% 0 0)', filter:'brightness(.9)'},
+      {clipPath:'inset(0 0 0 0)', filter:'brightness(1)'}
     ],{duration:dur,easing:ease,fill:'forwards'});
     from.animate([
       {transform:'scale(1) translateX(0)', filter:'brightness(1)'},
-      {transform:'scale(1.03)', filter:'brightness(.62)'}
+      {filter:'brightness(.72)'}
     ],{duration:dur,easing:ease,fill:'forwards'});
     blade.animate([
       {transform:'translateX(-260px)', opacity:0},
