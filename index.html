@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0A1F4D">
+<title>Lunch & Learn para Realtors · D.R. Horton · 16 dic 2026</title>
+<style>
+@font-face{font-family:'Playfair Display';src:url(assets/fonts/PlayfairDisplay-VariableFont_wght.ttf) format('truetype');font-weight:400 900;font-display:block}
+@font-face{font-family:'Playfair Display';src:url(assets/fonts/PlayfairDisplay-Italic-VariableFont_wght.ttf) format('truetype');font-weight:400 900;font-style:italic;font-display:block}
+@font-face{font-family:'Jost';src:url(assets/fonts/Jost-VariableFont_wght.ttf) format('truetype');font-weight:100 900;font-display:block}
+@font-face{font-family:'Great Vibes';src:url(assets/fonts/GreatVibes-Regular.ttf) format('truetype');font-display:block}
+:root{--navy:#0A1F4D;--navy2:#071736;--red:#C5263D;--gold:#E6C27A;--goldd:#b8914b;--cream:#FBF5E6;--ink:#0A1F4D;--ease:cubic-bezier(.22,.75,.2,1);--soft:rgba(251,245,230,.8)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#050e24;color:var(--cream);font-family:'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,video{display:block}
+#grain{position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+/* ======================= LANDSCAPE STAGE ======================= */
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center;overflow:hidden;background:var(--navy)}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;overflow:hidden;z-index:1;
+  clip-path:inset(0 0 0 100%);
+  transition:opacity .6s linear,visibility 0s linear 1s,clip-path 0s linear 1s}
+.slide.active{opacity:1;visibility:visible;clip-path:inset(0 0 0 0);z-index:3;
+  transition:clip-path 1.15s cubic-bezier(.7,0,.2,1),opacity 0s,visibility 0s}
+.slide.past{opacity:1;visibility:visible;clip-path:inset(0 100% 0 0);z-index:2;transition:clip-path 1.15s cubic-bezier(.7,0,.2,1) .02s,visibility 0s}
+/* photo parallax during transition */
+.slide .ph{transform:scale(1.12) translateX(5%);transition:transform 1.1s var(--ease)}
+.slide.active .ph,.slide.past .ph{transform:none;transition:transform 1.8s var(--ease)}
+.slide.past .ph{transform:scale(1.06) translateX(-4%)}
+
+/* reveal pieces */
+.rv{opacity:0;transition:opacity 1s var(--ease),transform 1.2s var(--ease),clip-path 1.3s var(--ease);transition-delay:0s}
+.rv.up{transform:translateY(34px)}
+.rv.lft{transform:translateX(-44px)}
+.rv.rgt{transform:translateX(44px)}
+.mk{display:block;overflow:hidden;padding-bottom:.08em}
+.mk>span{display:block;transform:translateY(110%);transition:transform 1.25s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.active .mk>span{transform:none}
+.ln{transform:scaleX(0);transform-origin:left;transition:transform 1.3s var(--ease) var(--d,.3s)}
+.active .ln{transform:scaleX(1)}
+.clip{clip-path:inset(0 0 100% 0);transition:clip-path 1.5s cubic-bezier(.7,0,.2,1) var(--d,.2s)}
+.active .clip{clip-path:inset(0 0 0 0)}
+.active .rv{opacity:1;transform:none;transition-delay:var(--d,0s)}
+
+/* photo motion (ken burns) */
+.kb{position:absolute;inset:0;background-size:cover;background-position:center;will-change:transform}
+.active .kb{animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{0%{transform:scale(1.02) translate(0,0)}100%{transform:scale(1.13) translate(-1.8%,-1.2%)}}
+
+/* type */
+.kick{display:flex;align-items:center;gap:16px;font-size:20px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.kick b{font-family:'Playfair Display';font-weight:600;font-size:24px;letter-spacing:.04em;color:var(--cream)}
+.kick i{display:block;width:72px;height:1px;background:var(--gold);opacity:.8}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.08}
+.gold{color:var(--gold)}
+.ital{font-style:italic;font-family:'Playfair Display',serif}
+.plaque{display:inline-block;background:var(--cream);border:1.5px solid var(--gold);border-radius:12px;padding:12px 22px 9px}
+.plaque img{height:62px}
+.frame{position:absolute;inset:30px;border:1px solid rgba(230,194,122,.38);pointer-events:none;z-index:6}
+.bg{position:absolute;inset:0;background:var(--navy)}
+
+/* site links */
+.site{display:inline-flex;flex-direction:column;gap:3px;padding:12px 0 10px;border-bottom:1px solid rgba(230,194,122,.55);position:relative}
+.site small{font-size:15px;letter-spacing:.26em;text-transform:uppercase;color:rgba(251,245,230,.7)}
+.site b{font-family:'Playfair Display';font-weight:600;font-size:30px;color:var(--gold)}
+.site:after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--cream);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.site:hover:after{transform:scaleX(1);transform-origin:left}
+
+/* ---------- S1 ---------- */
+#s1 .photo{position:absolute;top:0;right:0;bottom:0;width:50%;overflow:hidden}
+#s1 .photo .kbwrap{position:absolute;inset:0}
+#s1 .photo .kb{opacity:0;transition:opacity 2.4s ease}
+#s1 .photo .kb.on{opacity:1}
+#s1 .edge{position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--gold);z-index:2}
+#s1 .col{position:absolute;left:120px;top:96px;width:800px}
+#s1 .eyebrow{margin-top:34px;font-size:20px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+#s1 .script{font-size:128px;line-height:.95;margin:18px 0 6px -4px}
+#s1 h1{font-size:52px;font-weight:500;line-height:1.14;max-width:780px}
+#s1 .thanks{font-size:27px;margin-top:16px;color:rgba(251,245,230,.82)}
+#s1 .meta{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:10px 26px;font-size:23px;align-items:baseline}
+#s1 .meta dt{font-size:16px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);padding-top:4px}
+#s1 .meta dd b{font-family:'Playfair Display';font-weight:600;font-size:27px}
+#s1 .sites{position:absolute;left:120px;bottom:112px;display:flex;gap:56px;align-items:flex-end}
+#s1 .pcap{position:absolute;right:64px;bottom:64px;z-index:3;font-size:18px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream);background:rgba(7,23,54,.62);padding:8px 14px}
+
+/* ---------- S2 ---------- */
+#s2 .head{position:absolute;left:120px;right:120px;top:96px}
+#s2 h2{font-size:72px;margin-top:18px}
+#s2 .sub{font-size:26px;margin-top:14px;color:var(--soft)}
+#s2 .figs{position:absolute;left:120px;right:120px;top:392px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(230,194,122,.45);border-bottom:1px solid rgba(230,194,122,.45)}
+#s2 .fg{padding:34px 34px 36px;border-left:1px solid rgba(230,194,122,.22)}
+#s2 .fg:first-child{border-left:0;padding-left:0}
+#s2 .fg .yr{font-size:17px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+#s2 .fg .num{font-family:'Playfair Display';font-weight:600;font-size:84px;line-height:1;margin-top:14px;color:var(--cream);white-space:nowrap}
+#s2 .fg .num.g{color:var(--gold)}
+#s2 .fg p{font-size:23px;line-height:1.38;margin-top:14px;color:var(--soft)}
+#s2 .tl{position:absolute;left:120px;right:120px;top:740px;display:grid;grid-template-columns:repeat(4,1fr);padding-top:30px}
+#s2 .tl .base{position:absolute;left:0;right:0;top:8px;height:1px;background:rgba(230,194,122,.3)}
+#s2 .tl .bar{position:absolute;left:0;top:8px;height:1px;width:0;background:var(--gold);transition:width 2.4s var(--ease) 1.3s}
+#s2.active .tl .bar{width:100%}
+#s2 .pt{position:relative;padding-right:20px}
+#s2 .pt:before{content:"";position:absolute;left:0;top:-28px;width:13px;height:13px;border-radius:50%;background:var(--navy);border:2px solid var(--gold)}
+#s2 .pt .d{font-family:'Playfair Display';font-size:29px;color:var(--gold)}
+#s2 .pt .t{font-size:21px;margin-top:3px;color:var(--soft)}
+#s2 .note{position:absolute;left:120px;bottom:110px;font-size:25px}
+#s2 .note b{color:var(--gold);font-weight:600}
+#s2 .src{position:absolute;right:120px;bottom:114px;font-size:17px;color:rgba(251,245,230,.55)}
+
+/* ---------- S3 ---------- */
+#s3 .pic{position:absolute;left:0;top:0;bottom:0;width:38%;overflow:hidden;clip-path:inset(0 0 0 100%);transition:clip-path 1.5s cubic-bezier(.7,0,.2,1) .15s}
+#s3.active .pic{clip-path:inset(0 0 0 0)}
+#s3 .cap{position:absolute;left:64px;bottom:104px;z-index:3;font-size:18px;letter-spacing:.22em;text-transform:uppercase;background:rgba(7,23,54,.62);padding:8px 14px}
+#s3 .wrap{position:absolute;left:calc(38% + 80px);right:110px;top:96px}
+#s3 h2{font-size:64px;margin-top:18px}
+#s3 .list{margin-top:34px}
+#s3 .it{display:grid;grid-template-columns:70px 1fr;gap:24px;padding:22px 0;border-top:1px solid rgba(230,194,122,.28)}
+#s3 .it:last-child{border-bottom:1px solid rgba(230,194,122,.28)}
+#s3 .n{font-family:'Playfair Display';font-style:italic;font-size:44px;line-height:1;color:var(--gold)}
+#s3 .it h3{font-size:32px}
+#s3 .it p{font-size:22.5px;line-height:1.4;margin-top:7px;color:var(--soft)}
+#s3 .it.key .n{color:var(--red)}
+
+/* ---------- S4 ---------- */
+#s4 .pic{position:absolute;right:0;top:0;bottom:0;width:40%;overflow:hidden;clip-path:inset(100% 0 0 0);transition:clip-path 1.5s cubic-bezier(.7,0,.2,1) .15s}
+#s4.active .pic{clip-path:inset(0 0 0 0)}
+#s4 .pic .edge{position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--gold);z-index:2}
+#s4 .cap{position:absolute;right:64px;bottom:66px;z-index:3;font-size:18px;letter-spacing:.22em;text-transform:uppercase;background:rgba(7,23,54,.62);padding:8px 14px}
+#s4 .wrap{position:absolute;left:120px;width:960px;top:100px}
+#s4 h2{font-size:78px;margin-top:18px}
+#s4 .sub{font-size:28px;line-height:1.42;margin-top:22px;color:var(--soft);max-width:900px}
+#s4 .rows{margin-top:40px}
+#s4 .row{display:grid;grid-template-columns:300px 1fr;gap:30px;padding:24px 0;border-top:1px solid rgba(230,194,122,.28);align-items:baseline}
+#s4 .row:last-child{border-bottom:1px solid rgba(230,194,122,.28)}
+#s4 .row h3{font-size:31px;color:var(--gold);font-weight:600}
+#s4 .row p{font-size:25px;line-height:1.38;color:var(--cream)}
+#s4 .sites{margin-top:44px;display:flex;gap:60px}
+
+/* ---------- S5 ---------- */
+#s5 .left{position:absolute;left:120px;top:96px;width:760px}
+#s5 h2{font-size:78px;margin-top:18px}
+#s5 .big{display:flex;align-items:flex-end;gap:24px;margin-top:20px}
+#s5 .big .num{font-family:'Playfair Display';font-weight:600;font-size:148px;line-height:.85;color:var(--gold)}
+#s5 .big .lb{font-size:25px;line-height:1.32;max-width:420px;color:var(--soft);padding-bottom:6px}
+#s5 .regions{margin-top:30px}
+#s5 .rg{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:baseline;padding:16px 0;border-top:1px solid rgba(230,194,122,.25)}
+#s5 .rg:last-child{border-bottom:1px solid rgba(230,194,122,.25)}
+#s5 .rg .k{font-family:'Playfair Display';font-size:34px;color:var(--gold);text-align:right}
+#s5 .rg .v{font-size:19.5px;line-height:1.4;color:var(--soft)}
+#s5 .rg .v b{display:block;font-size:19px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--cream)}
+#s5 .wall{position:absolute;left:940px;right:110px;top:96px;bottom:196px;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr);gap:16px}
+#s5 .tile{position:relative;overflow:hidden;background:#061434;clip-path:inset(100% 0 0 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1) var(--d,.4s)}
+#s5.active .tile{clip-path:inset(0 0 0 0)}
+#s5 .tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+#s5 .tile .lab{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 12px;background:linear-gradient(0deg,rgba(7,23,54,.88),transparent);font-family:'Playfair Display';font-size:23px}
+#s5 .note{position:absolute;left:940px;right:110px;bottom:112px;font-size:22px;line-height:1.45;color:var(--soft)}
+#s5 .note b{color:var(--gold);font-weight:600}
+
+/* ---------- S6 ---------- */
+#s6 .wrap{position:absolute;left:120px;top:96px;width:880px}
+#s6 h2{font-size:74px;margin-top:18px}
+#s6 .steps{position:relative;margin-top:50px}
+#s6 .st{display:grid;grid-template-columns:84px 1fr;gap:26px;padding:24px 0;border-top:1px solid rgba(230,194,122,.25);align-items:baseline}
+#s6 .st:last-child{border-bottom:1px solid rgba(230,194,122,.25)}
+#s6 .st .n{font-family:'Playfair Display';font-style:italic;font-size:46px;line-height:1;color:var(--gold)}
+#s6 .st h3{font-size:36px}
+#s6 .st p{font-size:24px;margin-top:6px;color:var(--soft);line-height:1.35}
+#s6 .side{position:absolute;right:110px;top:96px;width:720px;bottom:100px}
+#s6 .side .t{font-size:19px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+#s6 .qrs{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.qrc{display:block;background:var(--cream);color:var(--navy);padding:30px 26px 26px;text-align:center;border:1px solid var(--gold)}
+.qrc .who{font-size:16px;letter-spacing:.26em;text-transform:uppercase;color:#7a5b22;font-weight:600}
+.qrc img{width:250px;height:250px;margin:16px auto 14px}
+.qrc .u{font-family:'Playfair Display';font-weight:700;font-size:31px;color:var(--navy);white-space:nowrap}
+.qrc .tap{font-size:17px;margin-top:6px;color:#3d4d72}
+#s6 .scan{margin-top:20px;font-size:20px;color:var(--soft);text-align:center}
+
+/* ---------- S7 ---------- */
+#s7 .phw{position:absolute;inset:0;overflow:hidden}
+#s7 .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,23,54,.72),rgba(7,23,54,.86))}
+#s7 .ctr{position:absolute;left:0;right:0;top:104px;text-align:center}
+#s7 .script{font-size:200px;line-height:1;margin-top:26px}
+#s7 h2{font-size:76px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-top:8px;color:var(--gold)}
+#s7 .p{font-size:32px;margin-top:18px;font-style:italic;font-family:'Playfair Display';color:rgba(251,245,230,.88)}
+#s7 .hosts{margin-top:26px;font-size:21px;letter-spacing:.24em;text-transform:uppercase}
+#s7 .hosts i{display:inline-block;width:5px;height:5px;background:var(--gold);border-radius:50%;margin:0 18px 5px;vertical-align:middle}
+#s7 .qrs{margin:34px auto 0;display:flex;justify-content:center;gap:30px}
+#s7 .qrc{width:300px;padding:20px 20px 18px}
+#s7 .qrc img{width:170px;height:170px;margin:10px auto 10px}
+#s7 .qrc .u{font-size:27px}
+
+/* ---------- chrome ---------- */
+#progress{position:absolute;left:0;top:0;height:4px;width:0;background:var(--gold);z-index:20;transition:width .9s var(--ease)}
+#dots{position:absolute;left:50%;bottom:54px;transform:translateX(-50%);display:flex;gap:12px;z-index:20}
+#dots button{width:10px;height:10px;border-radius:50%;border:1px solid var(--gold);background:transparent;cursor:pointer;transition:all .4s var(--ease);padding:0}
+#dots button.on{background:var(--gold);width:34px;border-radius:6px}
+.foot{position:absolute;left:90px;right:90px;bottom:50px;display:flex;justify-content:space-between;font-size:17px;letter-spacing:.2em;text-transform:uppercase;color:rgba(251,245,230,.55);z-index:7;pointer-events:none}
+.navbtn{position:absolute;top:50%;margin-top:-30px;width:60px;height:60px;border-radius:50%;border:1px solid rgba(230,194,122,.5);background:rgba(7,23,54,.5);color:var(--gold);font-size:28px;z-index:20;cursor:pointer;opacity:0;transition:opacity .4s}
+#stage:hover .navbtn{opacity:.85}
+#prevb{left:46px}#nextb{right:46px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+
+/* ======================= PORTRAIT PHONE ======================= */
+body.portrait{overflow:auto;background:var(--navy)}
+body.portrait #stage{position:static;width:100%;height:auto;transform:none!important;overflow:visible;background:var(--navy)}
+body.portrait .slide,body.portrait .slide.active,body.portrait .slide.past{position:relative;inset:auto;opacity:1;visibility:visible;clip-path:none;transition:none;overflow:hidden;padding:34px 22px 30px;border-bottom:1px solid rgba(230,194,122,.35)}
+body.portrait .slide .ph,body.portrait .slide.past .ph{transform:none}
+body.portrait .rv{opacity:0}
+body.portrait .slide.in .rv{opacity:1;transform:none;transition-delay:calc(var(--d,0s)*.6)}
+body.portrait .mk>span{transform:translateY(110%)}
+body.portrait .slide.in .mk>span{transform:none}
+body.portrait .ln{transform:scaleX(0)}
+body.portrait .slide.in .ln{transform:scaleX(1)}
+body.portrait .clip{clip-path:inset(0 0 100% 0)}
+body.portrait .slide.in .clip{clip-path:inset(0 0 0 0)}
+body.portrait .frame,body.portrait .navbtn{display:none}
+body.portrait .slide>*{position:relative;z-index:2}
+body.portrait .slide>.bg,body.portrait .slide>.phw,body.portrait .slide>.ov{z-index:0}
+body.portrait .slide>.photo,body.portrait .slide>.pic{z-index:2}
+body.portrait #progress{position:fixed;height:3px}
+body.portrait #dots{position:fixed;bottom:auto;top:10px;gap:8px;background:rgba(7,23,54,.55);padding:6px 10px;border-radius:20px}
+body.portrait #dots button{width:7px;height:7px}
+body.portrait #dots button.on{width:22px}
+body.portrait .foot{position:static;margin-top:26px;font-size:11px;letter-spacing:.16em}
+body.portrait .col,body.portrait .wrap,body.portrait .left,body.portrait .head,body.portrait .side,body.portrait .sites,body.portrait .figs,body.portrait .tl,body.portrait .wall,body.portrait .note,body.portrait .src,body.portrait .ctr{position:static!important;width:auto!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important}
+body.portrait .plaque img{height:46px}
+body.portrait .plaque{padding:9px 16px 7px}
+body.portrait .kick{font-size:13px;letter-spacing:.24em}
+body.portrait .kick b{font-size:16px}
+body.portrait h2{font-size:36px!important;line-height:1.1}
+body.portrait .site b{font-size:22px}
+body.portrait .site small{font-size:11px}
+
+/* S1 portrait */
+body.portrait #s1{padding:0 0 30px}
+body.portrait #s1 .photo{position:relative;width:100%;height:300px;inset:auto}
+body.portrait #s1 .edge{display:none}
+body.portrait #s1 .col{padding:26px 22px 0}
+body.portrait #s1 .eyebrow{font-size:12px;margin-top:22px}
+body.portrait #s1 .script{font-size:76px;margin-top:10px}
+body.portrait #s1 h1{font-size:31px}
+body.portrait #s1 .thanks{font-size:19px}
+body.portrait #s1 .meta{margin-top:22px;grid-template-columns:1fr;gap:2px;font-size:17px}
+body.portrait #s1 .meta dt{font-size:11px;margin-top:10px}
+body.portrait #s1 .meta dd b{font-size:20px}
+body.portrait #s1 .sites{display:flex;flex-wrap:wrap;gap:14px 34px;padding:0 22px;margin-top:26px!important}
+body.portrait #s1 .pcap{right:14px;bottom:14px;font-size:11px}
+/* S2 portrait */
+body.portrait #s2 .sub{font-size:17px}
+body.portrait #s2 .figs{display:grid;grid-template-columns:1fr 1fr;margin-top:24px}
+body.portrait #s2 .fg{padding:18px 14px}
+body.portrait #s2 .fg:nth-child(odd){border-left:0;padding-left:0}
+body.portrait #s2 .fg:nth-child(n+3){border-top:1px solid rgba(230,194,122,.22)}
+body.portrait #s2 .fg .yr{font-size:11px}
+body.portrait #s2 .fg .num{font-size:42px}
+body.portrait #s2 .fg p{font-size:15px}
+body.portrait #s2 .tl{display:block;margin-top:26px;padding:0 0 0 22px}
+body.portrait #s2 .tl .base{left:5px;right:auto;top:6px;bottom:6px;width:1px;height:auto}
+body.portrait #s2 .tl .bar{display:none}
+body.portrait #s2 .pt{padding:0 0 16px}
+body.portrait #s2 .pt:before{left:-22px;top:7px;width:11px;height:11px}
+body.portrait #s2 .pt .d{font-size:21px}
+body.portrait #s2 .pt .t{font-size:15px}
+body.portrait #s2 .note{margin-top:8px;font-size:17px}
+body.portrait #s2 .src{margin-top:10px;font-size:12px}
+/* S3 portrait */
+body.portrait #s3{padding:0 0 30px}
+body.portrait #s3 .pic{position:relative;width:100%;height:260px;inset:auto;clip-path:none}
+body.portrait #s3 .wrap{padding:26px 22px 0}
+body.portrait #s3 .cap{left:14px;bottom:14px;font-size:11px}
+body.portrait #s3 .list{margin-top:20px}
+body.portrait #s3 .it{grid-template-columns:40px 1fr;gap:12px;padding:16px 0}
+body.portrait #s3 .n{font-size:30px}
+body.portrait #s3 .it h3{font-size:22px}
+body.portrait #s3 .it p{font-size:16px}
+/* S4 portrait */
+body.portrait #s4{padding:34px 0 30px}
+body.portrait #s4 .wrap{padding:0 22px}
+body.portrait #s4 .sub{font-size:18px}
+body.portrait #s4 .rows{margin-top:22px}
+body.portrait #s4 .row{grid-template-columns:1fr;gap:4px;padding:16px 0}
+body.portrait #s4 .row h3{font-size:22px}
+body.portrait #s4 .row p{font-size:17px}
+body.portrait #s4 .sites{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:26px}
+body.portrait #s4 .pic{position:relative;width:100%;height:250px;inset:auto;margin-top:30px;clip-path:none}
+body.portrait #s4 .pic .edge{display:none}
+body.portrait #s4 .cap{right:14px;bottom:14px;font-size:11px}
+body.portrait #s4 .foot{padding:0 22px}
+/* S5 portrait */
+body.portrait #s5 .big{margin-top:16px}
+body.portrait #s5 .big .num{font-size:92px}
+body.portrait #s5 .big .lb{font-size:16px}
+body.portrait #s5 .regions{margin-top:18px}
+body.portrait #s5 .rg{grid-template-columns:40px 1fr;gap:12px;padding:12px 0}
+body.portrait #s5 .rg .k{font-size:26px}
+body.portrait #s5 .rg .v{font-size:14.5px}
+body.portrait #s5 .rg .v b{font-size:13px}
+body.portrait #s5 .wall{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+body.portrait #s5 .tile{aspect-ratio:16/10;clip-path:none}
+body.portrait #s5 .tile .lab{font-size:15px;padding:24px 10px 8px}
+body.portrait #s5 .note{margin-top:16px;font-size:15px}
+/* S6 portrait */
+body.portrait #s6 .steps{margin-top:22px}
+body.portrait #s6 .st{grid-template-columns:42px 1fr;gap:12px;padding:16px 0}
+body.portrait #s6 .st .n{font-size:32px}
+body.portrait #s6 .st h3{font-size:23px}
+body.portrait #s6 .st p{font-size:16px}
+body.portrait #s6 .side{margin-top:30px}
+body.portrait #s6 .side .t{font-size:12px}
+body.portrait #s6 .qrs{gap:12px}
+body.portrait .qrc{padding:16px 10px 14px}
+body.portrait .qrc .who{font-size:11px;letter-spacing:.2em}
+body.portrait .qrc img{width:min(140px,100%);height:auto;margin:10px auto}
+body.portrait .qrc .u{font-size:17px}
+body.portrait .qrc .tap{font-size:12px}
+body.portrait #s6 .scan{font-size:14px}
+/* S7 portrait */
+body.portrait #s7{background:var(--navy)}
+body.portrait #s7 .phw{position:absolute;inset:0}
+body.portrait #s7 .ctr{padding-top:30px;position:relative!important}
+body.portrait #s7 .script{font-size:110px;margin-top:18px}
+body.portrait #s7 h2{font-size:34px!important;letter-spacing:.1em}
+body.portrait #s7 .p{font-size:20px}
+body.portrait #s7 .hosts{font-size:12px;letter-spacing:.18em}
+body.portrait #s7 .hosts i{margin:0 8px 3px}
+body.portrait #s7 .qrs{gap:12px;margin-top:24px}
+body.portrait #s7 .qrc{width:auto;flex:1;padding:14px 8px 12px}
+body.portrait #s7 .qrc img{width:min(120px,100%)}
+body.portrait #s7 .qrc .u{font-size:15px}
+body.portrait #s7 .foot{position:relative}
+
+.dl{font-family:Jost;font-weight:400;font-size:.82em;margin-right:.04em;vertical-align:.04em}
+/* portrait fixes */
+body.portrait #dots{display:none}
+body.portrait #s2 .fg .num{font-size:34px}
+body.portrait #s7 .hosts i{display:inline-block}
+.nw{white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="stage">
+<div id="progress"></div>
+
+<!-- S1 BIENVENIDA -->
+<section class="slide" id="s1" data-title="Bienvenida">
+  <div class="bg"></div>
+  <div class="photo clip" style="--d:.05s">
+    <div class="ph">
+      <div class="kbwrap">
+        <div class="kb on" style="background-image:url(assets/img/cali-exterior.jpg)"></div>
+        <div class="kb" style="background-image:url(assets/img/cali-living.jpg)"></div>
+        <div class="kb" style="background-image:url(assets/img/cali-kitchen.jpg)"></div>
+      </div>
+    </div>
+    <div class="edge"></div>
+    <div class="pcap">Casa modelo Cali · Marion Oaks</div>
+  </div>
+  <div class="col">
+    <div class="rv up" style="--d:.3s"><span class="plaque"><img src="assets/img/logo-drh.svg" alt="D.R. Horton"></span></div>
+    <div class="eyebrow rv up" style="--d:.5s">El primer brunch de agradecimiento para Realtors</div>
+    <div class="mk"><span class="script" style="--d:.65s">Lunch &amp; Learn</span></div>
+    <h1 class="mk"><span style="--d:.9s">Homestead Exemption y <span class="gold">nuevas oportunidades</span> en casas nuevas</span></h1>
+    <div class="thanks ital rv up" style="--d:1.15s">Gracias por su gran trabajo y acompañamiento.</div>
+    <dl class="meta rv up" style="--d:1.35s">
+      <dt>Anfitriones</dt><dd><b>Manuel Campo · Raúl Lizaso</b> · D.R. Horton</dd>
+      <dt>Invitado</dt><dd><b>Esteban Moreno</b> · Lender, DHI Mortgage</dd>
+      <dt>Cuándo</dt><dd><b>Miércoles 16 de diciembre de 2026</b> · 12:00 PM</dd>
+      <dt>Dónde</dt><dd>Casa modelo Cali · 272 Marion Oaks Course, Ocala</dd>
+    </dl>
+  </div>
+  <div class="sites rv up" style="--d:1.6s">
+    <a class="site" href="https://manuelcampo.com" target="_blank" rel="noopener"><small>Manuel Campo</small><b>manuelcampo.com</b></a>
+    <a class="site" href="https://raullizasohomes.com" target="_blank" rel="noopener"><small>Raúl Lizaso</small><b>raullizasohomes.com</b></a>
+  </div>
+  <div class="frame"></div>
+</section>
+
+<!-- S2 ENMIENDA 3 -->
+<section class="slide" id="s2" data-title="Enmienda 3">
+  <div class="bg"></div>
+  <div class="head">
+    <div class="kick rv up"><b>01</b><i class="ln"></i>Reforma de taxes</div>
+    <h2 class="mk"><span style="--d:.2s">Enmienda 3: <span class="gold">más exención homestead</span> en Florida</span></h2>
+    <div class="sub rv up" style="--d:.4s">Aprobada por los votantes el 3 de noviembre de 2026 · Presenta: <span class="gold">Esteban Moreno</span></div>
+  </div>
+  <div class="figs">
+    <div class="fg rv up" style="--d:.55s"><div class="yr">2027</div><div class="num g" data-count="150000" data-prefix="$"><span class="dl">$</span>150,000</div><p>Hasta ese valor tasado, exento de impuestos no escolares.</p></div>
+    <div class="fg rv up" style="--d:.7s"><div class="yr">2028</div><div class="num g" data-count="250000" data-prefix="$"><span class="dl">$</span>250,000</div><p>Después se ajusta por inflación.</p></div>
+    <div class="fg rv up" style="--d:.85s"><div class="yr">Escolar</div><div class="num"><span class="dl">$</span>25,000</div><p>La exención para impuestos escolares se queda igual.</p></div>
+    <div class="fg rv up" style="--d:1s"><div class="yr">Sin homestead</div><div class="num">10% <span style="font-family:Jost;font-weight:300;color:var(--gold)">→</span> 5%</div><p>Baja el tope anual de aumento del avalúo.</p></div>
+  </div>
+  <div class="tl">
+    <div class="base"></div><div class="bar"></div>
+    <div class="pt rv up" style="--d:1.4s"><div class="d">3 nov 2026</div><div class="t">Aprobada por los votantes</div></div>
+    <div class="pt rv up" style="--d:1.7s"><div class="d">1 ene 2027</div><div class="t">Entra en vigor</div></div>
+    <div class="pt rv up" style="--d:2s"><div class="d">Rol 2027</div><div class="t">Primer año de impuestos que aplica</div></div>
+    <div class="pt rv up" style="--d:2.3s"><div class="d">2028</div><div class="t">Sube hasta $250,000</div></div>
+  </div>
+  <div class="note rv up" style="--d:2.6s">Importante: <b>los impuestos a la propiedad no se eliminan.</b></div>
+  <div class="src rv" style="--d:2.8s">Fuente: Florida Department of Revenue, PTO Bulletin 26-21</div>
+  <div class="frame"></div>
+</section>
+
+<!-- S3 QUE CAMBIA -->
+<section class="slide" id="s3" data-title="Qué cambia">
+  <div class="bg"></div>
+  <div class="pic"><div class="ph"><div class="kb" style="background-image:url(assets/img/cali-living.jpg)"></div></div><div class="cap rv" style="--d:1.3s">Casa modelo Cali · Marion Oaks</div></div>
+  <div class="wrap">
+    <div class="kick rv up"><b>02</b><i class="ln"></i>Lo que cambia</div>
+    <h2 class="mk"><span style="--d:.25s">Qué cambia para quien <span class="gold">compra casa nueva</span></span></h2>
+    <div class="list">
+      <div class="it rv lft" style="--d:.5s"><div class="n">1</div><div><h3>Más exención si es su residencia principal</h3><p>Hasta $150,000 en 2027 y hasta $250,000 en 2028 sobre impuestos no escolares, para quien califique.</p></div></div>
+      <div class="it key rv lft" style="--d:.68s"><div class="n">2</div><div><h3>Fecha clave: 31 de diciembre de 2026</h3><p>Quien no sea residente de Florida a esa fecha recibe $25,000 en impuestos escolares y hasta $50,000 en no escolares, si califica. El aumento empieza a partir del quinto año.</p></div></div>
+      <div class="it rv lft" style="--d:.86s"><div class="n">3</div><div><h3>Inversionistas y segundas casas</h3><p>El aumento anual del avalúo en propiedades sin homestead queda limitado al 5% (antes 10%).</p></div></div>
+      <div class="it rv lft" style="--d:1.04s"><div class="n">4</div><div><h3>Cada caso es diferente</h3><p>El ahorro exacto depende de cada propiedad. Que su cliente lo confirme con el Property Appraiser y con su lender.</p></div></div>
+    </div>
+  </div>
+  <div class="frame"></div>
+</section>
+
+<!-- S4 INCENTIVOS -->
+<section class="slide" id="s4" data-title="Incentivos">
+  <div class="bg"></div>
+  <div class="wrap">
+    <div class="kick rv up"><b>03</b><i class="ln"></i>Incentivos</div>
+    <h2 class="mk"><span style="--d:.2s">Incentivos actuales<br>de <span class="gold">D.R. Horton</span></span></h2>
+    <div class="sub rv up" style="--d:.45s">Cambian según la comunidad, la casa y la fecha. Manuel y Raúl se los confirman hoy, casa por casa.</div>
+    <div class="rows">
+      <div class="row rv up" style="--d:.6s"><h3>Financiamiento</h3><p>Pregúntele a Esteban Moreno, de DHI Mortgage, por los programas vigentes este mes.</p></div>
+      <div class="row rv up" style="--d:.75s"><h3>Casas en distintas etapas</h3><p>Opciones para diferentes fechas de mudanza.</p></div>
+      <div class="row rv up" style="--d:.9s"><h3>Trato directo</h3><p>Manuel y Raúl le confirman precio, incentivo y fecha estimada de cada casa.</p></div>
+    </div>
+    <div class="sites rv up" style="--d:1.1s;display:flex;gap:60px">
+      <a class="site" href="https://manuelcampo.com" target="_blank" rel="noopener"><small>Inventario e incentivos</small><b>manuelcampo.com</b></a>
+      <a class="site" href="https://raullizasohomes.com" target="_blank" rel="noopener"><small>Página de Raúl</small><b>raullizasohomes.com</b></a>
+    </div>
+  </div>
+  <div class="pic"><div class="ph"><div class="kb" style="background-image:url(assets/img/cali-kitchen.jpg)"></div></div><div class="edge"></div><div class="cap rv" style="--d:1.3s">Cocina · modelo Cali</div></div>
+  <div class="frame"></div>
+</section>
+
+<!-- S5 INVENTARIO -->
+<section class="slide" id="s5" data-title="Inventario">
+  <div class="bg"></div>
+  <div class="left">
+    <div class="kick rv up"><b>04</b><i class="ln"></i>Inventario</div>
+    <h2 class="mk"><span style="--d:.2s">Inventario <span class="gold">disponible</span></span></h2>
+    <div class="big rv up" style="--d:.4s"><div class="num" data-count="25">25</div><div class="lb">comunidades D.R. Horton</div></div>
+    <div class="regions">
+      <div class="rg rv lft" style="--d:.6s"><div class="k">11</div><div class="v"><b>Ocala</b>Derby Creek · Emerson Pointe · Laurel Commons · Marion Oaks · McGinley Landing · Mockingbird Reserve · Ocala Crossings South · Ocala Preserve · Ridge at Heath Brook · Silver Springs · Tartan Farms</div></div>
+      <div class="rg rv lft" style="--d:.75s"><div class="k">8</div><div class="v"><b>Alachua · Gainesville · Newberry</b>Avalon Woods · Briarwood · Buchanan Trails · Fletcher Trace · Oaks Preserve · Tara Esmerelda · Tara Verde · Tara Vista</div></div>
+      <div class="rg rv lft" style="--d:.9s"><div class="k">6</div><div class="v"><b>Belleview · Summerfield · Citrus · Wildwood</b>Autumn Glen · Sunset Hills · Citrus Springs · Lecanto Preserve · Triumph South · Twisted Oaks</div></div>
+    </div>
+  </div>
+  <div class="wall">
+    <div class="tile" style="--d:.35s;background:url(assets/img/posters/marion-oaks-spot-lots.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/marion-oaks-spot-lots.jpg" src="assets/video/marion-oaks-spot-lots.mp4"></video><div class="lab">Marion Oaks</div></div>
+    <div class="tile" style="--d:.45s;background:url(assets/img/posters/ocala-preserve.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/ocala-preserve.jpg" src="assets/video/ocala-preserve.mp4"></video><div class="lab">Ocala Preserve</div></div>
+    <div class="tile" style="--d:.55s;background:url(assets/img/posters/ridge-at-heath-brook.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/ridge-at-heath-brook.jpg" src="assets/video/ridge-at-heath-brook.mp4"></video><div class="lab">Ridge at Heath Brook</div></div>
+    <div class="tile" style="--d:.65s;background:url(assets/img/posters/ocala-crossings-south.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/ocala-crossings-south.jpg" src="assets/video/ocala-crossings-south.mp4"></video><div class="lab">Ocala Crossings South</div></div>
+    <div class="tile" style="--d:.75s;background:url(assets/img/posters/mockingbird-reserve-at-winding-oaks.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/mockingbird-reserve-at-winding-oaks.jpg" src="assets/video/mockingbird-reserve-at-winding-oaks.mp4"></video><div class="lab">Mockingbird Reserve</div></div>
+    <div class="tile" style="--d:.85s;background:url(assets/img/posters/mcginley-landing.jpg) center/cover"><video muted loop playsinline preload="auto" poster="assets/img/posters/mcginley-landing.jpg" src="assets/video/mcginley-landing.mp4"></video><div class="lab">McGinley Landing</div></div>
+  </div>
+  <div class="note rv up" style="--d:1.1s">Precios y disponibilidad cambian a diario. La lista del día está en <a href="https://manuelcampo.com" target="_blank" rel="noopener"><b>manuelcampo.com</b></a> y <a href="https://raullizasohomes.com" target="_blank" rel="noopener"><b>raullizasohomes.com</b></a>.</div>
+  <div class="frame"></div>
+</section>
+
+<!-- S6 COMO TRABAJAR -->
+<section class="slide" id="s6" data-title="Trabajemos juntos">
+  <div class="bg"></div>
+  <div class="wrap">
+    <div class="kick rv up"><b>05</b><i class="ln"></i>Trabajemos juntos</div>
+    <h2 class="mk"><span style="--d:.2s">Cómo trabajar con <span class="gold">Manuel y Raúl</span></span></h2>
+    <div class="steps">
+      <div class="st rv lft" style="--d:.5s"><div class="n">1</div><div><h3>Escríbanos o llámenos</h3><p>Cuéntenos qué busca su cliente.</p></div></div>
+      <div class="st rv lft" style="--d:.7s"><div class="n">2</div><div><h3>Le mostramos opciones</h3><p>Casas y comunidades que encajan con su presupuesto y su fecha.</p></div></div>
+      <div class="st rv lft" style="--d:.9s"><div class="n">3</div><div><h3>Financiamiento</h3><p>Lo conectamos con Esteban Moreno, de DHI Mortgage, si su cliente lo desea.</p></div></div>
+      <div class="st rv lft" style="--d:1.1s"><div class="n">4</div><div><h3>Hasta el cierre</h3><p>Le mantenemos informado en cada paso, de contrato a cierre.</p></div></div>
+    </div>
+  </div>
+  <div class="side">
+    <div class="t rv up" style="--d:.5s">Nuestras páginas</div>
+    <div class="qrs">
+      <a class="qrc clip" style="--d:.6s" href="https://manuelcampo.com" target="_blank" rel="noopener"><div class="who">Manuel Campo</div><img src="assets/img/qr-manuelcampo.svg" alt="QR manuelcampo.com"><div class="u">manuelcampo.com</div><div class="tap">Toque para abrir</div></a>
+      <a class="qrc clip" style="--d:.8s" href="https://raullizasohomes.com" target="_blank" rel="noopener"><div class="who">Raúl Lizaso</div><img src="assets/img/qr-raullizaso.svg" alt="QR raullizasohomes.com"><div class="u">raullizasohomes.com</div><div class="tap">Toque para abrir</div></a>
+    </div>
+    <div class="scan rv" style="--d:1.2s">Escanee el código con la cámara del celular</div>
+  </div>
+  <div class="frame"></div>
+</section>
+
+<!-- S7 GRACIAS Y RIFA -->
+<section class="slide" id="s7" data-title="Gracias y rifa">
+  <div class="phw"><div class="ph"><div class="kb" style="background-image:url(assets/img/cali-exterior.jpg)"></div></div></div>
+  <div class="ov"></div>
+  <div class="ctr">
+    <div class="rv up" style="--d:.2s"><span class="plaque"><img src="assets/img/logo-drh.svg" alt="D.R. Horton"></span></div>
+    <div class="mk"><span class="script" style="--d:.45s">¡Gracias!</span></div>
+    <h2 class="mk"><span style="--d:.7s">Hora de la rifa</span></h2>
+    <div class="p rv up" style="--d:.95s">Gracias por su gran trabajo y acompañamiento.</div>
+    <div class="hosts rv up" style="--d:1.1s">Manuel Campo <i></i> Raúl Lizaso <i></i> <span class="nw">D.R. Horton</span></div>
+    <div class="qrs">
+      <a class="qrc rv up" style="--d:1.3s" href="https://manuelcampo.com" target="_blank" rel="noopener"><div class="who">Manuel Campo</div><img src="assets/img/qr-manuelcampo.svg" alt="QR manuelcampo.com"><div class="u">manuelcampo.com</div></a>
+      <a class="qrc rv up" style="--d:1.45s" href="https://raullizasohomes.com" target="_blank" rel="noopener"><div class="who">Raúl Lizaso</div><img src="assets/img/qr-raullizaso.svg" alt="QR raullizasohomes.com"><div class="u">raullizasohomes.com</div></a>
+    </div>
+  </div>
+  <div class="frame"></div>
+</section>
+
+<div class="foot" id="footbar"><span>D.R. Horton · Lunch &amp; Learn para Realtors</span><span id="pg">1 / 7</span></div>
+<div id="dots"></div>
+<button class="navbtn" id="prevb" aria-label="Anterior">&#8249;</button>
+<button class="navbtn" id="nextb" aria-label="Siguiente">&#8250;</button>
+</div>
+<div id="grain"></div>
+
+<script>
+(function(){
+const stage=document.getElementById('stage');
+const slides=[...document.querySelectorAll('.slide')];
+const N=slides.length;let cur=-1;
+const portraitMQ=matchMedia('(orientation: portrait) and (max-width: 900px)');
+const isP=()=>portraitMQ.matches;
+function fit(){document.body.classList.toggle('portrait',isP());
+  if(isP()){stage.style.transform='';return}
+  const s=Math.min(innerWidth/1920,innerHeight/1080);
+  stage.style.transform='translate(-50%,-50%) scale('+s+')'}
+const dots=document.getElementById('dots');
+slides.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('aria-label',s.dataset.title);b.onclick=e=>{e.stopPropagation();go(i)};dots.appendChild(b)});
+function fmt(n){return n.toLocaleString('en-US')}
+function countUp(el){const to=+el.dataset.count;const pre=el.dataset.prefix||'';const t0=performance.now();const dur=1500;
+  (function f(t){const p=Math.min(1,(t-t0)/dur);const e=1-Math.pow(1-p,3);el.innerHTML=(pre?'<span class="dl">'+pre+'</span>':'')+fmt(Math.round(to*e));if(p<1)requestAnimationFrame(f)})(t0)}
+function mark(i){const fb=document.getElementById('footbar');fb.style.visibility=(!isP()&&(i===2))?'hidden':'';[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));
+  document.getElementById('progress').style.width=((i+1)/N*100)+'%';
+  document.getElementById('pg').textContent=(i+1)+' / '+N}
+function go(i,scroll){i=Math.max(0,Math.min(N-1,i));
+  if(isP()){cur=i;mark(i);if(scroll!==false)slides[i].scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#'+(i+1));return}
+  if(i===cur)return;
+  slides.forEach((s,k)=>{s.classList.toggle('active',k===i);s.classList.toggle('past',k<i)});
+  mark(i);
+  slides[i].querySelectorAll('video').forEach(v=>{v.currentTime=0;v.play().catch(()=>{})});
+  slides.forEach((s,k)=>{if(k!==i)s.querySelectorAll('video').forEach(v=>v.pause())});
+  slides[i].querySelectorAll('[data-count]').forEach(el=>setTimeout(()=>countUp(el),650));
+  cur=i;history.replaceState(null,'','#'+(i+1));}
+window.go=go;
+addEventListener('keydown',e=>{if(isP())return;if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();go(cur+1)}else if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(cur-1)}else if(e.key==='Home')go(0);else if(e.key==='End')go(N-1);else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}});
+document.getElementById('prevb').onclick=e=>{e.stopPropagation();go(cur-1)};
+document.getElementById('nextb').onclick=e=>{e.stopPropagation();go(cur+1)};
+stage.addEventListener('click',e=>{if(isP()||e.target.closest('button,a'))return;const x=e.clientX/innerWidth;go(x<.3?cur-1:cur+1)});
+let sx=null,sy=null;addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{if(sx===null||isP())return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){go(dx<0?cur+1:cur-1)}sx=null},{passive:true});
+// S1 crossfade
+const kbs=[...document.querySelectorAll('#s1 .kbwrap .kb')];let ki=0;setInterval(()=>{kbs[ki].classList.remove('on');ki=(ki+1)%kbs.length;kbs[ki].classList.add('on')},6500);
+// portrait: reveal on scroll + videos + counters
+let io=null,counted=new WeakSet();
+function setupPortrait(){
+  if(io)io.disconnect();
+  if(!isP()){slides.forEach(s=>s.classList.remove('in'));return}
+  io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){const s=en.target;s.classList.add('in');
+    s.querySelectorAll('video').forEach(v=>v.play().catch(()=>{}));
+    s.querySelectorAll('[data-count]').forEach(el=>{if(!counted.has(el)){counted.add(el);countUp(el)}});
+    if(en.intersectionRatio>.45){cur=slides.indexOf(s);mark(cur)}}});
+  },{threshold:[.2,.5]});
+  slides.forEach(s=>io.observe(s));
+}
+function fromHash(scroll){const h=parseInt(location.hash.slice(1));go(h>=1&&h<=N?h-1:0,scroll)}
+function relayout(){fit();setupPortrait()}
+addEventListener('resize',relayout);portraitMQ.addEventListener&&portraitMQ.addEventListener('change',relayout);
+addEventListener('hashchange',()=>fromHash(true));
+fit();setupPortrait();fromHash(true);
+})();
+</script>
+</body>
+</html>
